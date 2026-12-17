@@ -1,6 +1,6 @@
 {
  "city": "chennai",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "87 show(s) at 17 venue(s): The Vijay Park Multiplex: Injambakkam ECR 4K Atmos, MAYAJAAL Multiplex: ECR, Chennai, Cinepolis: BSR Mall, OMR, Thoraipakkam",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -11,7 +11,8 @@
    "20261220": "BOOKABLE",
    "20261221": "BOOKABLE",
    "20261222": "BOOKABLE",
-   "20261223": "BOOKABLE"
+   "20261223": "BOOKABLE",
+   "20261224": "BOOKABLE"
   },
   "shows": {
    "ACTN|48318|20261217|DIAMOND": {
@@ -172,7 +173,7 @@
     "cat": "NORMAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "3",
+    "status": "1",
     "time": "01:45 PM",
     "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam"
    },
@@ -181,7 +182,7 @@
     "cat": "EXECUTIVE",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "0",
     "time": "01:25 PM",
     "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam"
    },
@@ -190,7 +191,7 @@
     "cat": "NORMAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "01:25 PM",
     "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam"
    },
@@ -226,7 +227,7 @@
     "cat": "NORMAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "05:00 PM",
     "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam"
    },
@@ -248,30 +249,12 @@
     "time": "08:15 PM",
     "venue": "Cinepolis: BSR Mall, OMR, Thoraipakkam"
    },
-   "DMAC|877|20261217|QUARTZ": {
-    "attr": "DEVI",
-    "cat": "QUARTZ",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "09:55 AM",
-    "venue": "Devi Cineplex: Anna Salai, Chennai"
-   },
-   "DMAC|877|20261217|ZIRCON": {
-    "attr": "DEVI",
-    "cat": "ZIRCON",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "1",
-    "time": "09:55 AM",
-    "venue": "Devi Cineplex: Anna Salai, Chennai"
-   },
    "DMAC|878|20261217|QUARTZ": {
     "attr": "DEVI",
     "cat": "QUARTZ",
     "date": "20261217",
     "price": "211.00",
-    "status": "1",
+    "status": "0",
     "time": "01:20 PM",
     "venue": "Devi Cineplex: Anna Salai, Chennai"
    },
@@ -289,7 +272,7 @@
     "cat": "QUARTZ",
     "date": "20261217",
     "price": "211.00",
-    "status": "0",
+    "status": "1",
     "time": "08:10 PM",
     "venue": "Devi Cineplex: Anna Salai, Chennai"
    },
@@ -298,7 +281,7 @@
     "cat": "ZIRCON",
     "date": "20261217",
     "price": "61.74",
-    "status": "2",
+    "status": "1",
     "time": "08:10 PM",
     "venue": "Devi Cineplex: Anna Salai, Chennai"
    },
@@ -307,7 +290,7 @@
     "cat": "QUARTZ",
     "date": "20261217",
     "price": "211.00",
-    "status": "0",
+    "status": "1",
     "time": "11:35 PM",
     "venue": "Devi Cineplex: Anna Salai, Chennai"
    },
@@ -319,42 +302,6 @@
     "status": "3",
     "time": "11:35 PM",
     "venue": "Devi Cineplex: Anna Salai, Chennai"
-   },
-   "GCRP|18261|20261217|DIAMOND": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "DIAMOND",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
-   },
-   "GCRP|18261|20261217|PEARL": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "PEARL",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
-   },
-   "GCRP|18262|20261217|DIAMOND": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "DIAMOND",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "1",
-    "time": "09:15 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
-   },
-   "GCRP|18262|20261217|PEARL": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "PEARL",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "3",
-    "time": "09:15 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
    },
    "GCRP|18264|20261217|DIAMOND": {
     "attr": "PLF ENG SUBTITLE",
@@ -392,30 +339,12 @@
     "time": "10:50 PM",
     "venue": "Green Cinemas 4K Atmos, PLF: Padi"
    },
-   "GCRP|18267|20261217|DIAMOND": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "DIAMOND",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "0",
-    "time": "12:01 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
-   },
-   "GCRP|18267|20261217|PEARL": {
-    "attr": "PLF ENG SUBTITLE",
-    "cat": "PEARL",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "1",
-    "time": "12:01 AM",
-    "venue": "Green Cinemas 4K Atmos, PLF: Padi"
-   },
    "INPR|71055|20261217|BUDGET": {
     "attr": "",
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "1",
     "time": "04:10 PM",
     "venue": "INOX: LUXE Phoenix Market City, Velachery"
    },
@@ -424,7 +353,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "0",
     "time": "04:10 PM",
     "venue": "INOX: LUXE Phoenix Market City, Velachery"
    },
@@ -433,7 +362,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "07:35 PM",
     "venue": "INOX: LUXE Phoenix Market City, Velachery"
    },
@@ -487,7 +416,7 @@
     "cat": "CLUB",
     "date": "20261217",
     "price": "210.98",
-    "status": "2",
+    "status": "1",
     "time": "08:40 PM",
     "venue": "INOX: The Marina Mall, OMR"
    },
@@ -496,7 +425,7 @@
     "cat": "EXECUTIVE",
     "date": "20261217",
     "price": "61.74",
-    "status": "3",
+    "status": "2",
     "time": "08:40 PM",
     "venue": "INOX: The Marina Mall, OMR"
    },
@@ -505,7 +434,7 @@
     "cat": "CLUB",
     "date": "20261217",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "11:50 PM",
     "venue": "INOX: The Marina Mall, OMR"
    },
@@ -514,45 +443,9 @@
     "cat": "EXECUTIVE",
     "date": "20261217",
     "price": "61.74",
-    "status": "3",
+    "status": "2",
     "time": "11:50 PM",
     "venue": "INOX: The Marina Mall, OMR"
-   },
-   "MAYJ|244107|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244107|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244108|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "2",
-    "time": "10:30 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244108|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "10:30 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
    "MAYJ|244109|20261217|FIRST CLASS": {
     "attr": "4K DOLBY 7.1",
@@ -624,42 +517,6 @@
     "price": "61.74",
     "status": "3",
     "time": "11:50 PM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244197|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244197|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "2",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244198|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "2",
-    "time": "10:15 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244198|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "10:15 AM",
     "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
    "MAYJ|244199|20261217|FIRST CLASS": {
@@ -734,42 +591,6 @@
     "time": "11:35 PM",
     "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
-   "MAYJ|244241|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244241|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244242|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "2",
-    "time": "10:10 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244242|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "10:10 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
    "MAYJ|244243|20261217|FIRST CLASS": {
     "attr": "4K DOLBY 7.1",
     "cat": "FIRST CLASS",
@@ -793,7 +614,7 @@
     "cat": "FIRST CLASS",
     "date": "20261217",
     "price": "211.00",
-    "status": "3",
+    "status": "2",
     "time": "11:30 PM",
     "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
@@ -804,42 +625,6 @@
     "price": "61.74",
     "status": "3",
     "time": "11:30 PM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244257|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244257|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244258|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "2",
-    "time": "10:05 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244258|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "10:05 AM",
     "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
    "MAYJ|244259|20261217|FIRST CLASS": {
@@ -912,42 +697,6 @@
     "price": "61.74",
     "status": "3",
     "time": "11:25 PM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244275|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "1",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244275|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244485|20261217|FIRST CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "FIRST CLASS",
-    "date": "20261217",
-    "price": "211.00",
-    "status": "2",
-    "time": "09:30 AM",
-    "venue": "MAYAJAAL Multiplex: ECR, Chennai"
-   },
-   "MAYJ|244485|20261217|SECOND CLASS": {
-    "attr": "4K DOLBY 7.1",
-    "cat": "SECOND CLASS",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "09:30 AM",
     "venue": "MAYAJAAL Multiplex: ECR, Chennai"
    },
    "MAYJ|244486|20261217|FIRST CLASS": {
@@ -1054,7 +803,7 @@
     "cat": "PRIME",
     "date": "20261217",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "11:35 PM",
     "venue": "PVR: Aerohub, Chennai"
    },
@@ -1126,7 +875,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "11:15 PM",
     "venue": "PVR: Perambur, Spectrum Mall"
    },
@@ -1135,7 +884,7 @@
     "cat": "CLASSIC",
     "date": "20261217",
     "price": "66.74",
-    "status": "3",
+    "status": "2",
     "time": "04:30 PM",
     "venue": "PVR: Grand Mall, Velachery"
    },
@@ -1153,7 +902,7 @@
     "cat": "CLASSIC",
     "date": "20261217",
     "price": "61.74",
-    "status": "3",
+    "status": "2",
     "time": "11:15 PM",
     "venue": "PVR: Grand Mall, Velachery"
    },
@@ -1171,7 +920,7 @@
     "cat": "CLASSIC",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "01:20 PM",
     "venue": "PVR: Grand Galada, Pallavaram"
    },
@@ -1189,7 +938,7 @@
     "cat": "CLASSIC",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "04:50 PM",
     "venue": "PVR: Grand Galada, Pallavaram"
    },
@@ -1225,7 +974,7 @@
     "cat": "CLASSIC",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "1",
     "time": "08:30 PM",
     "venue": "PVR: Grand Galada, Pallavaram"
    },
@@ -1234,7 +983,7 @@
     "cat": "PRIME",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "0",
     "time": "08:30 PM",
     "venue": "PVR: Grand Galada, Pallavaram"
    },
@@ -1243,7 +992,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "2",
     "time": "01:30 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1288,7 +1037,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "0",
+    "status": "1",
     "time": "08:10 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1297,7 +1046,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "2",
     "time": "11:30 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1315,7 +1064,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "3",
     "time": "01:15 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1333,7 +1082,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "04:40 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1351,7 +1100,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "08:10 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1369,7 +1118,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "3",
     "time": "11:35 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1378,7 +1127,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "0",
+    "status": "1",
     "time": "11:35 PM",
     "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall"
    },
@@ -1468,7 +1217,7 @@
     "cat": "PRIME",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "01:10 PM",
     "venue": "PVR: Heritage RSL ECR, Chennai"
    },
@@ -1522,7 +1271,7 @@
     "cat": "PRIME",
     "date": "20261217",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "11:25 PM",
     "venue": "PVR: Heritage RSL ECR, Chennai"
    },
@@ -1630,7 +1379,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "0",
+    "status": "1",
     "time": "08:10 PM",
     "venue": "PVR: Sathyam, Royapettah"
    },
@@ -1652,57 +1401,12 @@
     "time": "11:35 PM",
     "venue": "PVR: Sathyam, Royapettah"
    },
-   "RSSC|126971|20261217|GoldStar": {
-    "attr": "2K/DOLBY 7.1",
-    "cat": "GoldStar",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "0",
-    "time": "12:01 AM",
-    "venue": "Rohini Silver Screens: Koyambedu"
-   },
-   "RSSC|126998|20261217|GoldStar": {
-    "attr": "2K/DOLBY 7.1",
-    "cat": "GoldStar",
-    "date": "20261217",
-    "price": "190.00",
-    "status": "3",
-    "time": "06:01 AM",
-    "venue": "Rohini Silver Screens: Koyambedu"
-   },
-   "TVHP|27140|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "211.44",
-    "status": "2",
-    "time": "07:00 AM",
-    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
-   },
-   "TVHP|27159|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "211.44",
-    "status": "3",
-    "time": "10:20 AM",
-    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
-   },
-   "TVHP|27160|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "211.44",
-    "status": "3",
-    "time": "01:40 PM",
-    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
-   },
    "TVHP|27161|20261217|ELITE": {
     "attr": "4K DOLBY ATMOS",
     "cat": "ELITE",
     "date": "20261217",
     "price": "211.44",
-    "status": "2",
+    "status": "3",
     "time": "05:00 PM",
     "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
    },
@@ -1724,15 +1428,6 @@
     "time": "01:25 PM",
     "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
    },
-   "TVHP|27475|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "211.44",
-    "status": "0",
-    "time": "12:10 AM",
-    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
-   },
    "TVHP|27476|20261217|ELITE": {
     "attr": "4K DOLBY ATMOS",
     "cat": "ELITE",
@@ -1751,6 +1446,15 @@
     "time": "05:20 PM",
     "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
    },
+   "TVHP|27493|20261217|ELITE": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "211.44",
+    "status": "3",
+    "time": "08:40 PM",
+    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
+   },
    "TVHP|27494|20261217|ELITE": {
     "attr": "4K DOLBY ATMOS",
     "cat": "ELITE",
@@ -1760,35 +1464,62 @@
     "time": "02:00 PM",
     "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
    },
-   "TVHP|27510|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "211.44",
-    "status": "0",
-    "time": "12:15 AM",
-    "venue": "The Vijay Park Multiplex: Injambakkam ECR 4K Atmos"
-   },
-   "VVGT|34317|20261217|ECONOMY": {
+   "VVGT|34010|20261217|ECONOMY": {
     "attr": "",
     "cat": "ECONOMY",
     "date": "20261217",
-    "price": "241.46",
+    "price": "200.00",
     "status": "3",
-    "time": "12:25 AM",
+    "time": "11:45 AM",
     "venue": "Vels Theatres: Chennai"
    },
-   "VVGT|34317|20261217|ELITE 3D": {
+   "VVGT|34010|20261217|ELITE": {
     "attr": "",
-    "cat": "ELITE 3D",
+    "cat": "ELITE",
     "date": "20261217",
-    "price": "241.46",
-    "status": "0",
-    "time": "12:25 AM",
+    "price": "200.00",
+    "status": "3",
+    "time": "11:45 AM",
+    "venue": "Vels Theatres: Chennai"
+   },
+   "VVGT|34011|20261217|ECONOMY": {
+    "attr": "",
+    "cat": "ECONOMY",
+    "date": "20261217",
+    "price": "200.00",
+    "status": "3",
+    "time": "03:00 PM",
+    "venue": "Vels Theatres: Chennai"
+   },
+   "VVGT|34011|20261217|ELITE": {
+    "attr": "",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "200.00",
+    "status": "3",
+    "time": "03:00 PM",
+    "venue": "Vels Theatres: Chennai"
+   },
+   "VVGT|34012|20261217|ECONOMY": {
+    "attr": "",
+    "cat": "ECONOMY",
+    "date": "20261217",
+    "price": "200.00",
+    "status": "3",
+    "time": "06:15 PM",
+    "venue": "Vels Theatres: Chennai"
+   },
+   "VVGT|34012|20261217|ELITE": {
+    "attr": "",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "200.00",
+    "status": "3",
+    "time": "06:15 PM",
     "venue": "Vels Theatres: Chennai"
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": ""
 }
