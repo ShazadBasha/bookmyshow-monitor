@@ -1,6 +1,6 @@
 {
  "city": "chennai",
- "detail": "105 show(s) at 18 venue(s): The Vijay Park Multiplex: Injambakkam ECR 4K Atmos, MAYAJAAL Multiplex: ECR, Chennai, Rohini Silver Screens: Koyambedu",
+ "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -1789,6 +1789,6 @@
    }
   }
  },
- "status": "open",
+ "status": "blocked",
  "theatre": ""
 }
